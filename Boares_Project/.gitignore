@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# Variáveis sensíveis
+.env
+
+# Dados e Uploads (Muito importante!)
+data/
+*.db
+
+# Editores
+.vscode/
+.idea/
